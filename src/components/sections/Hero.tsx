@@ -1,7 +1,7 @@
 import { personalInfo, stats, pullQuote } from '@/data/personal';
 import { projects } from '@/data/projects';
 import HeroDiagram from '@/components/ui/HeroDiagram';
-import Marquee from '@/components/ui/Marquee';
+import SkillStrip from '@/components/ui/SkillStrip';
 
 export default function Hero() {
   const live = projects.filter((p) => p.live);
@@ -21,8 +21,7 @@ export default function Hero() {
             <p className="mt-10 max-w-xl font-display text-2xl md:text-3xl leading-snug">{pullQuote}</p>
 
             <p className="mt-6 max-w-xl text-mute leading-relaxed">
-              I build services that stay correct under concurrency and keep running when dependencies fail,
-              and ML systems whose results I can defend. Below is proof, not a list of technologies.
+              I build services that stay correct under concurrency and keep running when dependencies fail, and ML systems whose results I can defend.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -33,10 +32,17 @@ export default function Hero() {
                 See what I shipped
               </a>
               <a
+                href={personalInfo.resume}
+                download
+                className="rounded-md border border-rule px-5 py-2.5 text-sm hover:border-accent hover:text-accent transition-colors"
+              >
+                Resume
+              </a>
+              <a
                 href={`mailto:${personalInfo.email}`}
                 className="rounded-md border border-rule px-5 py-2.5 text-sm hover:border-accent hover:text-accent transition-colors"
               >
-                Contact me
+                Contact
               </a>
             </div>
           </div>
@@ -45,6 +51,7 @@ export default function Hero() {
             <HeroDiagram />
           </div>
         </div>
+        <SkillStrip />
 
         <dl className="mt-16 grid grid-cols-2 md:grid-cols-4 border-t border-rule">
           {stats.map((s) => (
@@ -75,7 +82,6 @@ export default function Hero() {
           <a href={personalInfo.linkedin} className="underline decoration-rule hover:decoration-accent" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </section>
-      <Marquee />
     </>
   );
 }

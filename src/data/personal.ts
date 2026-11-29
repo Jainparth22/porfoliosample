@@ -13,6 +13,7 @@ export const personalInfo = {
   linkedin: 'https://linkedin.com/in/jainparth22',
   portfolio: 'https://porfoliosample-zeta.vercel.app',
   location: 'India',
+  resume: '/Parth_Jain_Resume.pdf',
   openToWork: true,
 
   // Animated role titles in hero
@@ -24,7 +25,7 @@ export const personalInfo = {
     'CS Graduate, Data Science Student',
   ],
 
-  summary: `B.Tech CSE graduate of VIT Bhopal (provisional degree), also completing a BS in Data Science at IIT Madras, building
+  summary: `B.Tech CSE graduate of VIT Bhopal, also completing a BS in Data Science at IIT Madras, building
   backend systems, full-stack applications and deployable ML/NLP pipelines. I work with Flask, FastAPI,
   Redis, Celery and PostgreSQL, ship a resume analyzer on Hugging Face Spaces, and practise
   data structures daily: a 950+ day GeeksforGeeks streak and 200+ LeetCode problems solved.`,
@@ -86,30 +87,20 @@ export const stats = [
 export const pullQuote =
   'Most students build for the happy path. I build for edge cases, race conditions, and partial failures.';
 
-export const aboutIntro: string[] = [
-  'I am a CS graduate (VIT Bhopal, provisional degree), also completing a BS in Data Science at IIT Madras, bridging advanced Machine Learning with production-grade backend systems. I do not just write CRUD APIs; I engineer resilient, scalable architectures that behave correctly under real-world constraints.',
-];
+export const aboutIntro: string[] = [];
 
 export const aboutSections: { title: string; text: string }[] = [
   {
-    title: 'Architecture and distributed systems',
-    text: 'I build decoupled, event-driven backends using a modular monolith approach. This avoids premature microservices complexity while maintaining strict separation of concerns. By leveraging asynchronous message brokers, I ensure heavy background processing never blocks the core user flow.',
+    title: 'Concurrency',
+    text: 'State changes are atomic, so two requests cannot book the same slot.',
   },
   {
-    title: 'Concurrency and data integrity',
-    text: 'I design compare-and-set state machines to handle high concurrency. They prevent double-bookings and remove check-then-act race conditions, keeping state changes atomic and consistent across concurrent requests without relying on heavy database locks.',
+    title: 'Failure',
+    text: 'If Redis or a queue drops, the core flow falls back to in-memory or synchronous work.',
   },
   {
-    title: 'Resilience',
-    text: 'I build applications that survive partial failures through graceful degradation. If an async broker or cache drops, rate limiters and queues fall back to synchronous or in-memory execution so the core flow keeps working instead of failing. I also build stateful JWT authentication with JTI blacklisting for immediate token revocation.',
-  },
-  {
-    title: 'Open source and applied AI (Hugging Face)',
-    text: 'I contributed a semantic matching engine to Hugging Face Spaces. I cut inference memory by 50% with a shared global SentenceTransformer instance, and built a multi-tier NLP pipeline (FlashText taxonomy, then KeyBERT, then BGE embeddings) to replace fragile regex parsers.',
-  },
-  {
-    title: 'Rigorous ML experimentation',
-    text: 'I treat ML as a science, not a script. I reached 0.75 MAP@3 on a constrained 2,000-row dataset by showing that zero-shot logit extraction outperforms fine-tuning, which overfit badly, and I deliberately rejected SMOTE for high-dimensional sparse matrices.',
+    title: 'Evidence',
+    text: 'I compare against baselines and keep the negative results, such as fine-tuning that lost to zero-shot.',
   },
 ];
 

@@ -11,6 +11,7 @@ export interface Project {
   title: string;
   description: string;
   longDescription?: string;   // core idea
+  plain?: { problem: string; built: string; result: string }; // everyday-language summary
   tech: string[];             // Tech stack badges
   github: string;             // GitHub repo URL
   live?: string;              // Live demo URL (leave undefined if not deployed)
@@ -36,6 +37,7 @@ export const projects: Project[] = [
     longDescription: "A real campus problem, not a tutorial CRUD app: students apply to placement drives, companies manage drives and candidates, admins approve both. Built end to end, then hardened: auth, caching, async jobs, observability and tests.",
     tech: ["Flask", "Vue 3", "SQLAlchemy", "Alembic", "PostgreSQL / SQLite", "Redis", "Celery", "JWT", "Prometheus", "OpenTelemetry", "Docker Compose"],
     github: "https://github.com/Jainparth22/PlacementPortalApp",
+    plain: { problem: "Campus placements involve students, companies and approvals all at once.", built: "One website where students apply, companies manage candidates and admins approve both.", result: "223 automated tests, and it keeps running if its cache goes down." },
     metrics: [{ value: "57", label: "API paths in the OpenAPI spec" }, { value: "14", label: "database tables" }, { value: "223", label: "tests, no Redis or Postgres needed" }],
     flow: ["Vue 3 SPA", "Flask API", "Redis cache and state", "Celery workers", "Postgres / SQLite"],
     flowNote: "Redis down: in-process cache and inline jobs. The app degrades instead of failing.",
@@ -57,6 +59,7 @@ export const projects: Project[] = [
     longDescription: "Patients book slots and submit symptoms, doctors record visits, admins manage schedules and leave. The system is designed to stay correct under simultaneous bookings and to keep working when the LLM, email, calendar or Redis is down.",
     tech: ["FastAPI", "SQLAlchemy 2.0", "Alembic", "PostgreSQL / SQLite", "Redis", "Celery + Beat", "Google Gemini", "Docker Compose", "HTMX / Jinja2", "pytest"],
     github: "https://github.com/Jainparth22/Healthcare-Appointment-Follow-up-Manager",
+    plain: { problem: "Two patients can try to book the same appointment time.", built: "A clinic booking system for patients, doctors and admins.", result: "No double-bookings in tests with simultaneous requests." },
     metrics: [{ value: "10 min", label: "slot hold before it expires" }, { value: "5", label: "email retries before dead-letter" }, { value: "0", label: "double-bookings in race tests" }],
     flow: ["Patient picks slot", "Hold (compare-and-set)", "Idempotent confirm", "Outbox + Celery", "Email and Calendar"],
     flowNote: "Gemini triage and summaries always have a deterministic fallback, so the flow never breaks.",
@@ -77,6 +80,7 @@ export const projects: Project[] = [
     longDescription: "One app for the stock side of a small business: sales, purchasing and manufacturing, with stock following the state of each order or batch.",
     tech: ["Next.js 16", "TypeScript", "Prisma 6", "PostgreSQL (Neon)", "jose JWT", "Recharts", "Vercel"],
     github: "https://github.com/Jainparth22/Inventory-app",
+    plain: { problem: "Stock records drift when orders and inventory are updated separately.", built: "An app for sales, purchasing and manufacturing where stock updates with each order step.", result: "Stock cannot go below zero, and the app is online." },
     metrics: [{ value: "3", label: "stock flows: sales, purchase, manufacturing" }, { value: "4", label: "stages in a sales order" }, { value: "9", label: "API tests, including simultaneous requests" }],
     flow: ["Quotation", "Packing", "Dispatch", "Stock deducted", "Completed"],
     flowNote: "Stock leaves at Dispatch, in the same transaction as the status change. If there is not enough, nothing changes.",

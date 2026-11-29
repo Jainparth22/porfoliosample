@@ -47,7 +47,17 @@ export default function CaseStudy({
 
         {/* right: story */}
         <div className="md:col-span-8">
-          {p.longDescription && <p className="font-display text-xl md:text-2xl leading-relaxed">{p.longDescription}</p>}
+          {p.plain && (
+            <dl className="mb-8 space-y-3">
+              {([['Problem', p.plain.problem], ['What I built', p.plain.built], ['Result', p.plain.result]] as const).map(([k, v]) => (
+                <div key={k} className="grid sm:grid-cols-[8rem_1fr] gap-1 sm:gap-4">
+                  <dt className="font-mono text-xs uppercase tracking-widest text-accent pt-1">{k}</dt>
+                  <dd className="text-lg leading-relaxed">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+          {p.longDescription && !p.plain && <p className="font-display text-xl md:text-2xl leading-relaxed">{p.longDescription}</p>}
 
           {p.metrics && (
             <dl className={`mt-8 grid grid-cols-3 border-y ${rule}`}>

@@ -2,7 +2,7 @@ import SectionHead from '@/components/ui/SectionHead';
 import CaseStudy from '@/components/ui/CaseStudy';
 import { projects } from '@/data/projects';
 
-const slugs = ['SmartMCQsolver', 'Langchain-Workshop', 'MLtextclassificationpipeline', 'Cerebal-ross-store-sales-problem'];
+const slugs = ['SmartMCQsolver', 'Langchain-Workshop'];
 
 export default function Research() {
   const list = slugs

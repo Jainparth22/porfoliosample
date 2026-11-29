@@ -5,12 +5,37 @@ import SectionHead from '@/components/ui/SectionHead';
 import { projects, type ProjectCategory } from '@/data/projects';
 
 const tabs: { label: string; value: 'all' | ProjectCategory }[] = [
-  { label: 'Everything', value: 'all' },
+  { label: 'Highlights', value: 'all' },
   { label: 'Backend and full-stack', value: 'backend' },
   { label: 'ML and AI', value: 'ml' },
   { label: 'Distributed systems', value: 'distributed' },
   { label: 'Notes', value: 'coursework' },
 ];
+
+// Already shown in full above, so the default view leaves them out.
+const shownAbove = [
+  'PlacementPortalApp',
+  'Healthcare-Appointment-Follow-up-Manager',
+  'Inventory-app',
+  'SmartMCQsolver',
+  'Langchain-Workshop',
+];
+
+// Shown first in the default view.
+const first = [
+  'MLtextclassificationpipeline',
+  'Cerebal-ross-store-sales-problem',
+  'Resumeanalyser',
+  'hld-distributed-systems-portfolio',
+  'MayaCardio',
+  'MLworkshopProj',
+];
+
+const repo = (url: string) => url.split('/').pop() ?? '';
+const rank = (url: string) => {
+  const i = first.indexOf(repo(url));
+  return i === -1 ? first.length : i;
+};
 
 const labelFor: Record<string, string> = {
   featured: 'Featured',
@@ -22,6 +47,7 @@ const labelFor: Record<string, string> = {
 
 export default function AllWork() {
   const [active, setActive] = useState<'all' | ProjectCategory>('all');
+  const [expanded, setExpanded] = useState(false);
   const seen = new Set<string>();
   const list = projects.filter((p) => {
     if (active !== 'all' && !p.category.includes(active)) return false;
@@ -29,6 +55,14 @@ export default function AllWork() {
     seen.add(p.title);
     return true;
   });
+
+  const isDefault = active === 'all';
+  const ordered = isDefault
+    ? list
+        .filter((p) => !shownAbove.includes(repo(p.github)) && !p.category.includes('coursework'))
+        .sort((x, y) => rank(x.github) - rank(y.github))
+    : list;
+  const visible = isDefault && !expanded ? ordered.slice(0, first.length) : ordered;
 
   const kind = (cats: ProjectCategory[]) => {
     const c = cats.find((x) => x !== 'featured') ?? cats[0];
@@ -39,7 +73,7 @@ export default function AllWork() {
     <section id="all-work" className="mx-auto max-w-6xl px-5 py-28">
       <SectionHead
         no="04"
-        title="Everything else I have built"
+        title="More projects"
         note="The index from GitHub, 35 public repositories in total. Click a card to open the code."
       />
 
@@ -60,7 +94,7 @@ export default function AllWork() {
       </div>
 
       <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {list.map((p) => (
+        {visible.map((p) => (
           <li key={p.title}>
             <article className="group h-full flex flex-col border border-rule bg-sheet p-6 transition-all duration-200 hover:border-ink hover:-translate-y-1">
               <div className="flex items-center justify-between gap-3">
@@ -103,6 +137,16 @@ export default function AllWork() {
           </li>
         ))}
       </ul>
+
+      {isDefault && ordered.length > first.length && (
+        <button
+          onClick={() => setExpanded(!expanded)}
+          aria-expanded={expanded}
+          className="mt-8 rounded-md border border-rule px-4 py-2 text-sm hover:border-accent hover:text-accent transition-colors"
+        >
+          {expanded ? 'Show fewer' : `Show ${ordered.length - first.length} more projects`}
+        </button>
+      )}
 
       <p className="mt-10 text-sm">
         <a href="https://github.com/Jainparth22?tab=repositories" target="_blank" rel="noopener noreferrer" className="underline decoration-accent underline-offset-4">

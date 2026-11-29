@@ -1,5 +1,5 @@
 import SectionHead from '@/components/ui/SectionHead';
-import { aboutIntro, aboutSections, aboutStack, aboutClosing } from '@/data/personal';
+import { aboutIntro, aboutSections, aboutClosing } from '@/data/personal';
 
 export default function About() {
   return (
@@ -22,16 +22,6 @@ export default function About() {
               </div>
             ))}
           </div>
-
-          <dl className="mt-10 space-y-3 text-sm">
-            {aboutStack.map((s) => (
-              <div key={s.label} className="grid md:grid-cols-12 gap-2 md:gap-6">
-                <dt className="md:col-span-4 font-mono text-xs uppercase tracking-widest text-mute pt-0.5">{s.label}</dt>
-                <dd className="md:col-span-8 text-ink/80">{s.items}</dd>
-              </div>
-            ))}
-          </dl>
-
           <p className="mt-10 text-lg leading-relaxed">{aboutClosing}</p>
         </div>
       </div>
