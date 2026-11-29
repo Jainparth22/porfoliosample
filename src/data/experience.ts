@@ -26,10 +26,10 @@ export const experiences: ExperienceItem[] = [
     color: 'cyan',
     bullets: [
       'Completed two internship tracks (AI/ML, and Advanced Software Engineering & Development), each with a certificate of completion, covering full-stack development, MVC architecture, REST APIs, relational database design, SQL and ER modelling.',
-      'Built the capstone Smart Retail & Customer Intelligence Platform: OpenCV face recognition, product image classification, sentiment analysis and an FAQ chatbot behind a FastAPI gateway with a Streamlit dashboard.',
+      'Capstone (shared project): Smart Retail prototype with a FastAPI gateway, Streamlit dashboard, sentiment analysis and FAQ chatbot, with placeholder vision services; rebuilt afterwards with working face matching and product classification.',
       'Worked through end-to-end ML pipelines: feature engineering, model evaluation and neural networks for NLP tasks.',
     ],
-    tech: ['Python', 'FastAPI', 'Streamlit', 'OpenCV', 'scikit-learn', 'REST APIs', 'SQL'],
+    tech: ['Python', 'FastAPI', 'Streamlit', 'scikit-learn', 'REST APIs', 'SQL'],
   },
   {
     company: 'Hugging Face',
