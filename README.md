@@ -1,6 +1,6 @@
 # Parth Jain — Modern Developer Portfolio
 
-A high-performance, modular developer portfolio built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**. Designed with a cinematic dark theme inspired by modern developer portfolios.
+A high-performance, modular developer portfolio built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**. Designed with a cinematic dark theme inspired by modern developer portfolios.
 
 ---
 
