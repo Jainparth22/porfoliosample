@@ -279,7 +279,7 @@ export default function Terminal() {
         <h1 className="font-display text-4xl font-bold tracking-tight">
           Parth Jain<span className="text-accent">.</span>
         </h1>
-        <Link href="/classic" className={link}>Plain page view</Link>
+        <Link href="/" className={link}>Plain page view</Link>
       </header>
 
       <p className={dim}>$ whoami</p>

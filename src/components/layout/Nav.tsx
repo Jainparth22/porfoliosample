@@ -8,6 +8,7 @@ const links = [
   { label: 'All work', href: '#all-work' },
   { label: 'Skills', href: '#skills' },
   { label: 'About', href: '#about' },
+  { label: 'Terminal', href: '/terminal' },
 ];
 
 export default function Nav() {
