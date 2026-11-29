@@ -75,7 +75,7 @@ export const stats = [
   { label: 'Kaggle MAP@3 (LLM logit scoring beat fine-tuning)', value: '0.75', suffix: '', color: 'text-violet-400' },
   { label: 'Double-bookings in concurrent race tests', value: '0', suffix: '', color: 'text-cyan-400' },
   { label: 'Less RAM on my Hugging Face matcher', value: '50%', suffix: '', color: 'text-emerald-400' },
-  { label: 'Automated tests in my Placement Portal', value: '223', suffix: '', color: 'text-orange-400' },
+  { label: 'Automated tests in my Placement Portal', value: '249', suffix: '', color: 'text-orange-400' },
 ];
 
 // ------------------------------------------------------------
