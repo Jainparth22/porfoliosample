@@ -14,7 +14,7 @@ export default function Nav() {
   return (
     <header className="sticky top-0 z-40 bg-paper/85 backdrop-blur border-b border-rule">
       <nav className="mx-auto max-w-6xl px-5 h-14 flex items-center justify-between gap-6">
-        <a href="#top" className="font-serif text-lg tracking-tight shrink-0">
+        <a href="#top" className="font-display text-lg tracking-tight shrink-0">
           Parth Jain
         </a>
         <ul className="hidden md:flex gap-6 text-sm text-mute">
@@ -30,7 +30,7 @@ export default function Nav() {
           <ThemeToggle />
           <a
             href={`mailto:${personalInfo.email}`}
-            className="text-sm border border-ink px-3 py-1.5 hover:bg-ink hover:text-paper transition-colors"
+            className="text-sm rounded-md border border-rule px-3 py-1.5 hover:border-accent hover:text-accent transition-colors"
           >
             Get in touch
           </a>

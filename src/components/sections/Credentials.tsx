@@ -15,10 +15,10 @@ export default function Credentials() {
         {degrees.map((d) => (
           <Reveal key={d.institution}>
             <div className="h-full border border-rule bg-sheet p-8">
-              <p className="font-serif text-6xl md:text-7xl tracking-tight leading-none text-accent">
+              <p className="font-display text-6xl md:text-7xl tracking-tight leading-none text-accent">
                 {d.degree.split(',')[0].split(' ')[0]}
               </p>
-              <h3 className="mt-6 font-serif text-2xl leading-tight">{d.institution}</h3>
+              <h3 className="mt-6 font-display text-2xl leading-tight">{d.institution}</h3>
               <p className="mt-1 text-sm">{d.degree}</p>
               <p className="mt-4 font-mono text-xs text-mute">
                 {d.period} / {d.mode}
@@ -44,13 +44,13 @@ export default function Credentials() {
       </div>
 
       {/* coding profiles */}
-      <h3 className="font-serif text-3xl mb-6">Coding profiles</h3>
+      <h3 className="font-display text-3xl mb-6">Coding profiles</h3>
       <div className="grid md:grid-cols-3 gap-4 mb-20">
         {codingProfiles.map((p) => (
           <Reveal key={p.platform}>
             <div className="h-full border border-rule bg-sheet p-8 flex flex-col">
               <p className="font-mono text-xs uppercase tracking-widest text-mute">{p.platform}</p>
-              <p className="mt-4 font-serif text-6xl tracking-tight leading-none">{p.headline}</p>
+              <p className="mt-4 font-display text-6xl tracking-tight leading-none">{p.headline}</p>
               <p className="mt-2 text-sm text-mute">{p.headlineLabel}</p>
               {p.url && (
                 <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-auto pt-6 text-sm text-accent underline underline-offset-4 w-fit">
@@ -63,7 +63,7 @@ export default function Credentials() {
       </div>
 
       {/* certificates */}
-      <h3 className="font-serif text-3xl mb-6">Certificates</h3>
+      <h3 className="font-display text-3xl mb-6">Certificates</h3>
       <div className="space-y-10 mb-20">
         {groups.map((g) => (
           <div key={g.id}>
@@ -92,7 +92,7 @@ export default function Credentials() {
       </div>
 
       {/* badges */}
-      <h3 className="font-serif text-3xl mb-6">Badges</h3>
+      <h3 className="font-display text-3xl mb-6">Badges</h3>
       <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
         {badges.map((b) => (
           <li key={b.title} className="border border-rule bg-sheet p-4">

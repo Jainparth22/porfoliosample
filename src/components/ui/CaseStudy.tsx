@@ -24,7 +24,7 @@ export default function CaseStudy({
         <div className="md:col-span-4">
           <div className="md:sticky md:top-24">
             <p className="font-mono text-xs text-accent">{String(index + 1).padStart(2, '0')}</p>
-            <h3 className="mt-2 font-serif text-3xl md:text-4xl leading-tight tracking-tight">{p.title}</h3>
+            <h3 className="mt-2 font-display text-3xl md:text-4xl leading-tight tracking-tight">{p.title}</h3>
             <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
               {p.live && (
                 <a href={p.live} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4">
@@ -35,19 +35,25 @@ export default function CaseStudy({
                 Source code
               </a>
             </div>
-            <p className={`mt-6 font-mono text-[11px] leading-relaxed ${mute}`}>{p.tech.join('  /  ')}</p>
+            <ul className="mt-6 flex flex-wrap gap-1.5">
+              {p.tech.map((t) => (
+                <li key={t} className={`rounded border px-2 py-0.5 font-mono text-[11px] ${rule} ${mute}`}>
+                  {t}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
 
         {/* right: story */}
         <div className="md:col-span-8">
-          {p.longDescription && <p className="font-serif text-xl md:text-2xl leading-relaxed">{p.longDescription}</p>}
+          {p.longDescription && <p className="font-display text-xl md:text-2xl leading-relaxed">{p.longDescription}</p>}
 
           {p.metrics && (
             <dl className={`mt-8 grid grid-cols-3 border-y ${rule}`}>
               {p.metrics.map((m, i) => (
                 <div key={m.label} className={`py-5 pr-3 ${i > 0 ? `pl-4 border-l ${rule}` : ''}`}>
-                  <dt className="font-serif text-3xl md:text-4xl tracking-tight">{m.value}</dt>
+                  <dt className="font-display text-3xl md:text-4xl tracking-tight">{m.value}</dt>
                   <dd className={`mt-1 text-xs leading-snug ${mute}`}>{m.label}</dd>
                 </div>
               ))}
@@ -59,7 +65,7 @@ export default function CaseStudy({
               <ol className="flex flex-wrap items-center gap-y-2 text-sm">
                 {p.flow.map((step, i) => (
                   <li key={step} className="flex items-center">
-                    <span className={`border px-3 py-1.5 ${rule}`}>{step}</span>
+                    <span className={`rounded-md border bg-sheet px-3 py-1.5 font-mono text-xs ${rule}`}>{step}</span>
                     {i < p.flow!.length - 1 && <span className="px-2 text-accent">&rarr;</span>}
                   </li>
                 ))}

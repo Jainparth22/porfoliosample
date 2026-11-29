@@ -12,7 +12,7 @@ export default function Experience() {
             <div className="grid md:grid-cols-12 gap-6 md:gap-10 py-10 border-t border-rule">
               <div className="md:col-span-4">
                 <p className="font-mono text-xs text-mute">{e.period}</p>
-                <h3 className="mt-2 font-serif text-2xl leading-tight">{e.role}</h3>
+                <h3 className="mt-2 font-display text-2xl leading-tight">{e.role}</h3>
                 <p className="mt-1 text-sm text-mute">
                   {e.company} / {e.type}
                 </p>

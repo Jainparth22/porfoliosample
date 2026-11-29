@@ -17,7 +17,7 @@ export default function Skills() {
 
         <div className="mb-14 border-y border-rule py-8">
           <p className="font-mono text-xs uppercase tracking-widest text-mute mb-4">Reach for first</p>
-          <p className="font-serif text-3xl md:text-5xl leading-tight tracking-tight">
+          <p className="font-display text-3xl md:text-5xl leading-tight tracking-tight">
             {core.map((c, i) => (
               <span key={c}>
                 {c}
@@ -32,7 +32,7 @@ export default function Skills() {
             <Reveal key={c.title} delay={(i % 3) * 0.05}>
               <div className="h-full border border-rule bg-paper p-6 transition-colors hover:border-ink">
                 <p className="font-mono text-xs text-accent">{String(i + 1).padStart(2, '0')}</p>
-                <h3 className="mt-2 font-serif text-xl leading-tight">{c.title}</h3>
+                <h3 className="mt-2 font-display text-xl leading-tight">{c.title}</h3>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {c.skills.map((s) => (
                     <span key={s} className="border border-rule px-2 py-1 text-xs text-ink/80 hover:border-accent hover:text-accent transition-colors">

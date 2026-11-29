@@ -9,7 +9,7 @@ export default function About() {
 
         <div className="md:ml-[16.66%] max-w-3xl">
           {aboutIntro.map((p) => (
-            <p key={p} className="font-serif text-2xl leading-snug mb-12">
+            <p key={p} className="font-display text-2xl leading-snug mb-12">
               {p}
             </p>
           ))}

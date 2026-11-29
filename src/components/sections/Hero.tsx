@@ -10,17 +10,15 @@ export default function Hero() {
       <section id="top" className="mx-auto max-w-6xl px-5 pt-14 md:pt-24 pb-16">
         <div className="grid md:grid-cols-12 gap-12 items-end">
           <div className="md:col-span-7">
-            <p className="font-mono text-xs uppercase tracking-widest text-mute">
+            <p className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-mute"><span className="h-2 w-2 shrink-0 rounded-full bg-accent" />
               Backend and ML engineer / VIT Bhopal + IIT Madras
             </p>
 
-            <h1 className="mt-6 font-serif text-[clamp(3.5rem,10vw,8.5rem)] leading-[0.92] tracking-tight">
-              Parth
-              <br />
-              Jain<span className="text-accent">.</span>
+            <h1 className="mt-6 font-display text-[clamp(3rem,8vw,6.5rem)] font-bold leading-[0.95] tracking-tight">
+              Parth Jain<span className="text-accent">.</span>
             </h1>
 
-            <p className="mt-10 max-w-xl font-serif text-2xl md:text-3xl leading-snug">{pullQuote}</p>
+            <p className="mt-10 max-w-xl font-display text-2xl md:text-3xl leading-snug">{pullQuote}</p>
 
             <p className="mt-6 max-w-xl text-mute leading-relaxed">
               I build services that stay correct under concurrency and keep running when dependencies fail,
@@ -30,13 +28,13 @@ export default function Hero() {
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="#shipped"
-                className="bg-ink text-paper px-5 py-2.5 text-sm hover:bg-accent transition-colors"
+                className="rounded-md bg-accent text-paper px-5 py-2.5 text-sm hover:opacity-90 transition-opacity"
               >
                 See what I shipped
               </a>
               <a
                 href={`mailto:${personalInfo.email}`}
-                className="border border-ink px-5 py-2.5 text-sm hover:bg-ink hover:text-paper transition-colors"
+                className="rounded-md border border-rule px-5 py-2.5 text-sm hover:border-accent hover:text-accent transition-colors"
               >
                 Contact me
               </a>
@@ -51,7 +49,7 @@ export default function Hero() {
         <dl className="mt-16 grid grid-cols-2 md:grid-cols-4 border-t border-rule">
           {stats.map((s) => (
             <div key={s.label} className="py-6 pr-4 md:border-r border-rule last:border-r-0 md:pl-6 md:first:pl-0">
-              <dt className="font-serif text-5xl md:text-6xl tracking-tight">
+              <dt className="font-display text-5xl md:text-6xl tracking-tight">
                 {s.value}
                 <span className="text-2xl text-mute">{s.suffix}</span>
               </dt>

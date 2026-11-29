@@ -73,7 +73,7 @@ export default function AllWork() {
                 )}
               </div>
 
-              <h3 className="mt-4 font-serif text-2xl leading-tight tracking-tight">
+              <h3 className="mt-4 font-display text-2xl leading-tight tracking-tight">
                 <a href={p.github} target="_blank" rel="noopener noreferrer" className="after:absolute-none hover:text-accent">
                   {p.title}
                 </a>

@@ -4,7 +4,7 @@ export default function Contact() {
   return (
     <section id="contact" className="mx-auto max-w-6xl px-5 py-28">
       <p className="font-mono text-xs text-accent">08</p>
-      <h2 className="mt-3 font-serif text-[clamp(2.5rem,7vw,5.5rem)] leading-[1] tracking-tight max-w-4xl">
+      <h2 className="mt-3 font-display text-[clamp(2.5rem,7vw,5.5rem)] leading-[1] tracking-tight max-w-4xl">
         Hiring for backend or ML? Let&apos;s talk.
       </h2>
       <div className="mt-10 flex flex-col gap-3 text-lg">
