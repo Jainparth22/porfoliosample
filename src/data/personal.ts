@@ -94,7 +94,7 @@ export const aboutSections: { title: string; text: string }[] = [
   },
   {
     title: 'Evidence',
-    text: 'I compare against baselines and keep the negative results, such as fine-tuning that lost to zero-shot.',
+    text: 'I compare against baselines and keep the negative results, such as scores that fell once related questions were grouped.',
   },
 ];
 
