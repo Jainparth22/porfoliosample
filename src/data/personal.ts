@@ -45,12 +45,6 @@ export const achievements = [
     border: 'border-yellow-400/20',
   },
   {
-    title: 'Kaggle MAP@3: 0.75084',
-    description: 'Smart MCQ Solver finished 2.8% above the competition cutoff on the private leaderboard.',
-    color: 'text-violet-400',
-    border: 'border-violet-400/20',
-  },
-  {
     title: 'Two IITM Diplomas',
     description: 'Diploma in Programming and Diploma in Data Science, plus two Advanced Certificates.',
     color: 'text-cyan-400',
@@ -72,7 +66,7 @@ export const achievements = [
 
 // Hero stats: things only your own work can claim (not generic counts)
 export const stats = [
-  { label: 'Kaggle MAP@3 (LLM logit scoring beat fine-tuning)', value: '0.75', suffix: '', color: 'text-violet-400' },
+  { label: 'Question groups behind a 2,000-row MCQ dataset', value: '208', suffix: '', color: 'text-violet-400' },
   { label: 'Double-bookings in concurrent race tests', value: '0', suffix: '', color: 'text-cyan-400' },
   { label: 'Less RAM on my Hugging Face matcher', value: '50%', suffix: '', color: 'text-emerald-400' },
   { label: 'Automated tests in my Placement Portal', value: '249', suffix: '', color: 'text-orange-400' },

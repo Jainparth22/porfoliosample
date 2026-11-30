@@ -9,7 +9,7 @@ const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500', '600', '
 export const metadata: Metadata = {
   title: 'Parth Jain | Backend and ML engineer',
   description:
-    'Backend and ML engineer. Failure-tolerant backend systems, a 0.75 Kaggle MAP@3 result, and a live resume analyzer on Hugging Face. B.Tech CSE (VIT Bhopal) and BS Data Science (IIT Madras).',
+    'Backend and ML engineer. Failure-tolerant backend systems, leakage-aware ML evaluation, and a live resume analyzer on Hugging Face. B.Tech CSE (VIT Bhopal) and BS Data Science (IIT Madras).',
   authors: [{ name: 'Parth Jain', url: 'https://github.com/Jainparth22' }],
   openGraph: {
     title: 'Parth Jain | Backend and ML engineer',

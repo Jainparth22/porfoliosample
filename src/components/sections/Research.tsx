@@ -13,7 +13,7 @@ export default function Research() {
       <SectionHead
         no="02"
         title="Machine learning, with the experiment log"
-        note="I keep the negative results. They are usually the most useful part: fine-tuning that lost to zero-shot, oversampling that hurt, a metric that lied."
+        note="I keep the negative results. They are usually the most useful part: fine-tuning that added nothing on unseen questions, oversampling that hurt, a metric that lied."
       />
       {list.map((p, i) => (
         <CaseStudy key={p.title} p={p} index={i} />
