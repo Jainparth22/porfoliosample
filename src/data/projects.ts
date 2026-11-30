@@ -255,7 +255,7 @@ export const projects: Project[] = [
   {
     title: "Toxic Comment Classification (Kaggle)",
     description: "Four-class toxic comment classifier built with classical ML only; Macro F1 0.826, top ~150 of 600+ Kaggle teams.",
-    longDescription: "A course assignment turned into a five-milestone research process on 197,999 comments with a 20.9:1 class imbalance and a 'no transformers, no deep learning' constraint.",
+    longDescription: "A five-milestone classical ML study on 197,999 comments with a 20.9:1 class imbalance, with no deep learning allowed.",
     tech: ["Python", "scikit-learn", "TF-IDF", "LinearSVC", "Stacking", "FastAPI", "Docker", "pytest", "GitHub Actions"],
     github: "https://github.com/Jainparth22/MLtextclassificationpipeline",
     metrics: [{ value: "0.826", label: "Macro F1" }, { value: "Top ~150", label: "of 600+ Kaggle teams" }, { value: "20.9 : 1", label: "class imbalance" }],
@@ -267,10 +267,11 @@ export const projects: Project[] = [
     status: "demo",
     highlights: [
       "60,019 sparse features: word 1-3 grams and character 3-5 grams TF-IDF plus 19 metadata features.",
-      "Served as a FastAPI app with API keys, rate limiting, metrics and logs that never store comment text; 23 tests.",
+      "Served as a FastAPI app with API keys, rate limiting, metrics and logs that never store comment text; 30 tests.",
       "Winning model: stacking of four calibrated linear models with a Logistic Regression meta-learner.",
       "Macro F1 progression 0.777 to 0.826 across five milestones; LinearSVC gave the biggest single jump.",
       "Tested and rejected SMOTE-style oversampling in favour of class-weight optimisation.",
+      "A leak-free re-check of the linear model scores 0.82 macro-F1 and exposed a bias: neutral comments with some identity flags are flagged far more often.",
     ],
     showcase: "The score progression, the list of weaknesses found in the original notebooks (a validation leak among them) and the model card.",
   },
