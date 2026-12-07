@@ -37,7 +37,7 @@ export const projects: Project[] = [
     longDescription: "A real campus problem, not a tutorial CRUD app: students apply to placement drives, companies manage drives and candidates, admins approve both. Built end to end, then hardened: auth, caching, async jobs, observability and tests.",
     tech: ["Flask", "Vue 3", "SQLAlchemy", "Alembic", "PostgreSQL / SQLite", "Redis", "Celery", "JWT", "Prometheus", "OpenTelemetry", "Docker Compose"],
     github: "https://github.com/Jainparth22/PlacementPortalApp",
-    plain: { problem: "Campus placements involve students, companies and approvals all at once.", built: "One website where students apply, companies manage candidates and admins approve both.", result: "223 automated tests, and it keeps running if its cache goes down." },
+    plain: { problem: "Campus placements involve students, companies and approvals all at once.", built: "One website where students apply, companies manage candidates and admins approve both.", result: "249 automated tests, and it keeps running if its cache goes down." },
     metrics: [{ value: "58", label: "API paths in the OpenAPI spec" }, { value: "14", label: "database tables" }, { value: "249", label: "tests, no Redis or Postgres needed" }],
     flow: ["Vue 3 SPA", "Flask API", "Redis cache and state", "Celery workers", "Postgres / SQLite"],
     flowNote: "Redis down: in-process cache and inline jobs. The app degrades instead of failing.",
